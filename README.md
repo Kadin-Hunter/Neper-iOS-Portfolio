@@ -1,4 +1,4 @@
-# Neper
+# Neper: dB Meter & RTA
 
 <p align="center"><img src="assets/neper-icon.png" alt="Neper app icon" width="180"></p>
 
