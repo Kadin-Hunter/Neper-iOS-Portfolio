@@ -1,8 +1,8 @@
 # Neper
 
-**A sound level meter and real-time spectrum analyzer for iPhone.**
+<p align="center"><img src="assets/neper-icon.png" alt="Neper app icon" width="180"></p>
 
-Neper is an iOS measurement tool for understanding sound in the moment. It brings together real-time sound-pressure-level metering, frequency-band analysis, noise-exposure tracking, microphone calibration, and shareable measurement summaries.
+**Neper: dB Meter & RTA** is an iPhone sound level meter and real-time spectrum analyzer for understanding sound in the moment. It brings together real-time sound-pressure-level metering, frequency-band analysis, noise-exposure tracking, microphone calibration, and shareable measurement summaries.
 
 ## What it is designed to explore
 
